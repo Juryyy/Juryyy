@@ -5,20 +5,20 @@
 <text class="h" x="24" y="36">Languages</text>
 <clipPath id="bar"><rect x="24" y="52" width="352" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="52" width="169.23" height="8" fill="#3572A5"/>
-<rect x="193.23" y="52" width="85.19" height="8" fill="#3178c6"/>
-<rect x="278.42" y="52" width="36.37" height="8" fill="#b07219"/>
-<rect x="314.80" y="52" width="34.94" height="8" fill="#41b883"/>
-<rect x="349.74" y="52" width="7.59" height="8" fill="#e34c26"/>
-<rect x="357.33" y="52" width="7.43" height="8" fill="#f1e05a"/>
+<rect x="24.00" y="52" width="169.27" height="8" fill="#3572A5"/>
+<rect x="193.27" y="52" width="85.18" height="8" fill="#3178c6"/>
+<rect x="278.44" y="52" width="36.37" height="8" fill="#b07219"/>
+<rect x="314.81" y="52" width="34.94" height="8" fill="#41b883"/>
+<rect x="349.75" y="52" width="7.59" height="8" fill="#e34c26"/>
+<rect x="357.34" y="52" width="7.43" height="8" fill="#f1e05a"/>
 <rect x="364.76" y="52" width="3.11" height="8" fill="#89e051"/>
 <rect x="367.87" y="52" width="2.20" height="8" fill="#663399"/>
 <rect x="370.07" y="52" width="5.93" height="8" fill="#8b949e"/>
-<rect x="192.23" y="52" width="2" height="8" fill="#0d1117"/>
-<rect x="277.42" y="52" width="2" height="8" fill="#0d1117"/>
-<rect x="313.80" y="52" width="2" height="8" fill="#0d1117"/>
-<rect x="348.74" y="52" width="2" height="8" fill="#0d1117"/>
-<rect x="356.33" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="192.27" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="277.44" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="313.81" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="348.75" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="356.34" y="52" width="2" height="8" fill="#0d1117"/>
 <rect x="363.76" y="52" width="2" height="8" fill="#0d1117"/>
 <rect x="366.87" y="52" width="2" height="8" fill="#0d1117"/>
 <rect x="369.07" y="52" width="2" height="8" fill="#0d1117"/>
