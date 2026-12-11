@@ -5,30 +5,30 @@
 <text class="h" x="24" y="36">Languages</text>
 <clipPath id="bar"><rect x="24" y="52" width="352" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="52" width="169.27" height="8" fill="#3572A5"/>
-<rect x="193.27" y="52" width="85.18" height="8" fill="#3178c6"/>
-<rect x="278.44" y="52" width="36.37" height="8" fill="#b07219"/>
-<rect x="314.81" y="52" width="34.94" height="8" fill="#41b883"/>
-<rect x="349.75" y="52" width="7.59" height="8" fill="#e34c26"/>
-<rect x="357.34" y="52" width="7.43" height="8" fill="#f1e05a"/>
-<rect x="364.76" y="52" width="3.11" height="8" fill="#89e051"/>
-<rect x="367.87" y="52" width="2.20" height="8" fill="#663399"/>
-<rect x="370.07" y="52" width="5.93" height="8" fill="#8b949e"/>
-<rect x="192.27" y="52" width="2" height="8" fill="#ffffff"/>
-<rect x="277.44" y="52" width="2" height="8" fill="#ffffff"/>
-<rect x="313.81" y="52" width="2" height="8" fill="#ffffff"/>
-<rect x="348.75" y="52" width="2" height="8" fill="#ffffff"/>
-<rect x="356.34" y="52" width="2" height="8" fill="#ffffff"/>
-<rect x="363.76" y="52" width="2" height="8" fill="#ffffff"/>
-<rect x="366.87" y="52" width="2" height="8" fill="#ffffff"/>
-<rect x="369.07" y="52" width="2" height="8" fill="#ffffff"/>
+<rect x="24.00" y="52" width="170.12" height="8" fill="#3572A5"/>
+<rect x="194.12" y="52" width="84.65" height="8" fill="#3178c6"/>
+<rect x="278.77" y="52" width="36.14" height="8" fill="#b07219"/>
+<rect x="314.91" y="52" width="34.72" height="8" fill="#41b883"/>
+<rect x="349.63" y="52" width="7.54" height="8" fill="#e34c26"/>
+<rect x="357.18" y="52" width="7.39" height="8" fill="#f1e05a"/>
+<rect x="364.57" y="52" width="3.23" height="8" fill="#89e051"/>
+<rect x="367.80" y="52" width="2.18" height="8" fill="#663399"/>
+<rect x="369.98" y="52" width="6.02" height="8" fill="#8b949e"/>
+<rect x="193.12" y="52" width="2" height="8" fill="#ffffff"/>
+<rect x="277.77" y="52" width="2" height="8" fill="#ffffff"/>
+<rect x="313.91" y="52" width="2" height="8" fill="#ffffff"/>
+<rect x="348.63" y="52" width="2" height="8" fill="#ffffff"/>
+<rect x="356.18" y="52" width="2" height="8" fill="#ffffff"/>
+<rect x="363.57" y="52" width="2" height="8" fill="#ffffff"/>
+<rect x="366.80" y="52" width="2" height="8" fill="#ffffff"/>
+<rect x="368.98" y="52" width="2" height="8" fill="#ffffff"/>
 </g>
 <circle cx="29" cy="87.5" r="5" fill="#3572A5"/>
 <text class="n" x="40" y="92">Python</text>
-<text class="p" x="184" y="92" text-anchor="end">48.1%</text>
+<text class="p" x="184" y="92" text-anchor="end">48.3%</text>
 <circle cx="29" cy="109.5" r="5" fill="#3178c6"/>
 <text class="n" x="40" y="114">TypeScript</text>
-<text class="p" x="184" y="114" text-anchor="end">24.2%</text>
+<text class="p" x="184" y="114" text-anchor="end">24.0%</text>
 <circle cx="29" cy="131.5" r="5" fill="#b07219"/>
 <text class="n" x="40" y="136">Java</text>
 <text class="p" x="184" y="136" text-anchor="end">10.3%</text>
@@ -37,7 +37,7 @@
 <text class="p" x="184" y="158" text-anchor="end">9.9%</text>
 <circle cx="29" cy="175.5" r="5" fill="#e34c26"/>
 <text class="n" x="40" y="180">HTML</text>
-<text class="p" x="184" y="180" text-anchor="end">2.2%</text>
+<text class="p" x="184" y="180" text-anchor="end">2.1%</text>
 <circle cx="213" cy="87.5" r="5" fill="#f1e05a"/>
 <text class="n" x="224" y="92">JavaScript</text>
 <text class="p" x="368" y="92" text-anchor="end">2.1%</text>
