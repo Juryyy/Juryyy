@@ -5,21 +5,21 @@
 <text class="h" x="24" y="36">Languages</text>
 <clipPath id="bar"><rect x="24" y="52" width="352" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="52" width="170.87" height="8" fill="#3572A5"/>
-<rect x="194.87" y="52" width="84.04" height="8" fill="#3178c6"/>
-<rect x="278.92" y="52" width="35.76" height="8" fill="#b07219"/>
-<rect x="314.68" y="52" width="34.37" height="8" fill="#41b883"/>
-<rect x="349.04" y="52" width="8.31" height="8" fill="#e34c26"/>
-<rect x="357.36" y="52" width="7.33" height="8" fill="#f1e05a"/>
-<rect x="364.68" y="52" width="3.20" height="8" fill="#89e051"/>
+<rect x="24.00" y="52" width="170.69" height="8" fill="#3572A5"/>
+<rect x="194.69" y="52" width="83.99" height="8" fill="#3178c6"/>
+<rect x="278.68" y="52" width="35.74" height="8" fill="#b07219"/>
+<rect x="314.42" y="52" width="34.35" height="8" fill="#41b883"/>
+<rect x="348.76" y="52" width="8.61" height="8" fill="#e34c26"/>
+<rect x="357.37" y="52" width="7.32" height="8" fill="#f1e05a"/>
+<rect x="364.69" y="52" width="3.20" height="8" fill="#89e051"/>
 <rect x="367.88" y="52" width="2.16" height="8" fill="#663399"/>
 <rect x="370.04" y="52" width="5.96" height="8" fill="#8b949e"/>
-<rect x="193.87" y="52" width="2" height="8" fill="#0d1117"/>
-<rect x="277.92" y="52" width="2" height="8" fill="#0d1117"/>
-<rect x="313.68" y="52" width="2" height="8" fill="#0d1117"/>
-<rect x="348.04" y="52" width="2" height="8" fill="#0d1117"/>
-<rect x="356.36" y="52" width="2" height="8" fill="#0d1117"/>
-<rect x="363.68" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="193.69" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="277.68" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="313.42" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="347.76" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="356.37" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="363.69" y="52" width="2" height="8" fill="#0d1117"/>
 <rect x="366.88" y="52" width="2" height="8" fill="#0d1117"/>
 <rect x="369.04" y="52" width="2" height="8" fill="#0d1117"/>
 </g>
