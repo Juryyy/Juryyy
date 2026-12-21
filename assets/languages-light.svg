@@ -5,21 +5,21 @@
 <text class="h" x="24" y="36">Languages</text>
 <clipPath id="bar"><rect x="24" y="52" width="352" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="52" width="172.22" height="8" fill="#3572A5"/>
-<rect x="196.22" y="52" width="84.74" height="8" fill="#3178c6"/>
-<rect x="280.97" y="52" width="36.07" height="8" fill="#b07219"/>
-<rect x="317.03" y="52" width="34.66" height="8" fill="#41b883"/>
-<rect x="351.70" y="52" width="7.39" height="8" fill="#f1e05a"/>
+<rect x="24.00" y="52" width="172.15" height="8" fill="#3572A5"/>
+<rect x="196.15" y="52" width="84.78" height="8" fill="#3178c6"/>
+<rect x="280.93" y="52" width="36.08" height="8" fill="#b07219"/>
+<rect x="317.01" y="52" width="34.69" height="8" fill="#41b883"/>
+<rect x="351.69" y="52" width="7.39" height="8" fill="#f1e05a"/>
 <rect x="359.08" y="52" width="5.50" height="8" fill="#e34c26"/>
-<rect x="364.59" y="52" width="3.22" height="8" fill="#89e051"/>
+<rect x="364.58" y="52" width="3.23" height="8" fill="#89e051"/>
 <rect x="367.81" y="52" width="2.18" height="8" fill="#663399"/>
 <rect x="369.99" y="52" width="6.01" height="8" fill="#8b949e"/>
-<rect x="195.22" y="52" width="2" height="8" fill="#ffffff"/>
-<rect x="279.97" y="52" width="2" height="8" fill="#ffffff"/>
-<rect x="316.03" y="52" width="2" height="8" fill="#ffffff"/>
-<rect x="350.70" y="52" width="2" height="8" fill="#ffffff"/>
+<rect x="195.15" y="52" width="2" height="8" fill="#ffffff"/>
+<rect x="279.93" y="52" width="2" height="8" fill="#ffffff"/>
+<rect x="316.01" y="52" width="2" height="8" fill="#ffffff"/>
+<rect x="350.69" y="52" width="2" height="8" fill="#ffffff"/>
 <rect x="358.08" y="52" width="2" height="8" fill="#ffffff"/>
-<rect x="363.59" y="52" width="2" height="8" fill="#ffffff"/>
+<rect x="363.58" y="52" width="2" height="8" fill="#ffffff"/>
 <rect x="366.81" y="52" width="2" height="8" fill="#ffffff"/>
 <rect x="368.99" y="52" width="2" height="8" fill="#ffffff"/>
 </g>
@@ -34,7 +34,7 @@
 <text class="p" x="184" y="136" text-anchor="end">10.2%</text>
 <circle cx="29" cy="153.5" r="5" fill="#41b883"/>
 <text class="n" x="40" y="158">Vue</text>
-<text class="p" x="184" y="158" text-anchor="end">9.8%</text>
+<text class="p" x="184" y="158" text-anchor="end">9.9%</text>
 <circle cx="29" cy="175.5" r="5" fill="#f1e05a"/>
 <text class="n" x="40" y="180">JavaScript</text>
 <text class="p" x="184" y="180" text-anchor="end">2.1%</text>
