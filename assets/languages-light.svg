@@ -5,8 +5,8 @@
 <text class="h" x="24" y="36">Languages</text>
 <clipPath id="bar"><rect x="24" y="52" width="352" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="52" width="173.74" height="8" fill="#3572A5"/>
-<rect x="197.74" y="52" width="84.06" height="8" fill="#3178c6"/>
+<rect x="24.00" y="52" width="173.71" height="8" fill="#3572A5"/>
+<rect x="197.71" y="52" width="84.09" height="8" fill="#3178c6"/>
 <rect x="281.80" y="52" width="35.74" height="8" fill="#b07219"/>
 <rect x="317.54" y="52" width="34.34" height="8" fill="#41b883"/>
 <rect x="351.88" y="52" width="7.35" height="8" fill="#f1e05a"/>
@@ -14,7 +14,7 @@
 <rect x="364.69" y="52" width="3.20" height="8" fill="#89e051"/>
 <rect x="367.89" y="52" width="2.15" height="8" fill="#663399"/>
 <rect x="370.04" y="52" width="5.96" height="8" fill="#8b949e"/>
-<rect x="196.74" y="52" width="2" height="8" fill="#ffffff"/>
+<rect x="196.71" y="52" width="2" height="8" fill="#ffffff"/>
 <rect x="280.80" y="52" width="2" height="8" fill="#ffffff"/>
 <rect x="316.54" y="52" width="2" height="8" fill="#ffffff"/>
 <rect x="350.88" y="52" width="2" height="8" fill="#ffffff"/>
