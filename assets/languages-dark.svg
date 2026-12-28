@@ -5,42 +5,42 @@
 <text class="h" x="24" y="36">Languages</text>
 <clipPath id="bar"><rect x="24" y="52" width="352" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="52" width="173.71" height="8" fill="#3572A5"/>
-<rect x="197.71" y="52" width="84.09" height="8" fill="#3178c6"/>
-<rect x="281.80" y="52" width="35.74" height="8" fill="#b07219"/>
-<rect x="317.55" y="52" width="34.34" height="8" fill="#41b883"/>
-<rect x="351.88" y="52" width="7.35" height="8" fill="#f1e05a"/>
-<rect x="359.23" y="52" width="5.46" height="8" fill="#e34c26"/>
-<rect x="364.69" y="52" width="3.20" height="8" fill="#89e051"/>
-<rect x="367.89" y="52" width="2.15" height="8" fill="#663399"/>
-<rect x="370.04" y="52" width="5.96" height="8" fill="#8b949e"/>
-<rect x="196.71" y="52" width="2" height="8" fill="#0d1117"/>
-<rect x="280.80" y="52" width="2" height="8" fill="#0d1117"/>
-<rect x="316.55" y="52" width="2" height="8" fill="#0d1117"/>
-<rect x="350.88" y="52" width="2" height="8" fill="#0d1117"/>
-<rect x="358.23" y="52" width="2" height="8" fill="#0d1117"/>
-<rect x="363.69" y="52" width="2" height="8" fill="#0d1117"/>
-<rect x="366.89" y="52" width="2" height="8" fill="#0d1117"/>
-<rect x="369.04" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="24.00" y="52" width="183.98" height="8" fill="#3572A5"/>
+<rect x="207.98" y="52" width="79.24" height="8" fill="#3178c6"/>
+<rect x="287.22" y="52" width="33.69" height="8" fill="#b07219"/>
+<rect x="320.91" y="52" width="32.36" height="8" fill="#41b883"/>
+<rect x="353.27" y="52" width="6.92" height="8" fill="#f1e05a"/>
+<rect x="360.19" y="52" width="5.15" height="8" fill="#e34c26"/>
+<rect x="365.34" y="52" width="3.01" height="8" fill="#89e051"/>
+<rect x="368.35" y="52" width="2.03" height="8" fill="#663399"/>
+<rect x="370.38" y="52" width="5.62" height="8" fill="#8b949e"/>
+<rect x="206.98" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="286.22" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="319.91" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="352.27" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="359.19" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="364.34" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="367.35" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="369.38" y="52" width="2" height="8" fill="#0d1117"/>
 </g>
 <circle cx="29" cy="87.5" r="5" fill="#3572A5"/>
 <text class="n" x="40" y="92">Python</text>
-<text class="p" x="184" y="92" text-anchor="end">49.4%</text>
+<text class="p" x="184" y="92" text-anchor="end">52.3%</text>
 <circle cx="29" cy="109.5" r="5" fill="#3178c6"/>
 <text class="n" x="40" y="114">TypeScript</text>
-<text class="p" x="184" y="114" text-anchor="end">23.9%</text>
+<text class="p" x="184" y="114" text-anchor="end">22.5%</text>
 <circle cx="29" cy="131.5" r="5" fill="#b07219"/>
 <text class="n" x="40" y="136">Java</text>
-<text class="p" x="184" y="136" text-anchor="end">10.2%</text>
+<text class="p" x="184" y="136" text-anchor="end">9.6%</text>
 <circle cx="29" cy="153.5" r="5" fill="#41b883"/>
 <text class="n" x="40" y="158">Vue</text>
-<text class="p" x="184" y="158" text-anchor="end">9.8%</text>
+<text class="p" x="184" y="158" text-anchor="end">9.2%</text>
 <circle cx="29" cy="175.5" r="5" fill="#f1e05a"/>
 <text class="n" x="40" y="180">JavaScript</text>
-<text class="p" x="184" y="180" text-anchor="end">2.1%</text>
+<text class="p" x="184" y="180" text-anchor="end">2.0%</text>
 <circle cx="213" cy="87.5" r="5" fill="#e34c26"/>
 <text class="n" x="224" y="92">HTML</text>
-<text class="p" x="368" y="92" text-anchor="end">1.6%</text>
+<text class="p" x="368" y="92" text-anchor="end">1.5%</text>
 <circle cx="213" cy="109.5" r="5" fill="#89e051"/>
 <text class="n" x="224" y="114">Shell</text>
 <text class="p" x="368" y="114" text-anchor="end">0.9%</text>
@@ -49,5 +49,5 @@
 <text class="p" x="368" y="136" text-anchor="end">0.6%</text>
 <circle cx="213" cy="153.5" r="5" fill="#8b949e"/>
 <text class="n" x="224" y="158">Other</text>
-<text class="p" x="368" y="158" text-anchor="end">1.7%</text>
+<text class="p" x="368" y="158" text-anchor="end">1.6%</text>
 </svg>
