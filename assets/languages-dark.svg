@@ -5,23 +5,23 @@
 <text class="h" x="24" y="36">Languages</text>
 <clipPath id="bar"><rect x="24" y="52" width="352" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="52" width="183.98" height="8" fill="#3572A5"/>
-<rect x="207.98" y="52" width="79.24" height="8" fill="#3178c6"/>
-<rect x="287.22" y="52" width="33.69" height="8" fill="#b07219"/>
-<rect x="320.91" y="52" width="32.36" height="8" fill="#41b883"/>
-<rect x="353.27" y="52" width="6.92" height="8" fill="#f1e05a"/>
-<rect x="360.19" y="52" width="5.15" height="8" fill="#e34c26"/>
-<rect x="365.34" y="52" width="3.01" height="8" fill="#89e051"/>
-<rect x="368.35" y="52" width="2.03" height="8" fill="#663399"/>
-<rect x="370.38" y="52" width="5.62" height="8" fill="#8b949e"/>
-<rect x="206.98" y="52" width="2" height="8" fill="#0d1117"/>
-<rect x="286.22" y="52" width="2" height="8" fill="#0d1117"/>
-<rect x="319.91" y="52" width="2" height="8" fill="#0d1117"/>
-<rect x="352.27" y="52" width="2" height="8" fill="#0d1117"/>
-<rect x="359.19" y="52" width="2" height="8" fill="#0d1117"/>
-<rect x="364.34" y="52" width="2" height="8" fill="#0d1117"/>
-<rect x="367.35" y="52" width="2" height="8" fill="#0d1117"/>
-<rect x="369.38" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="24.00" y="52" width="184.17" height="8" fill="#3572A5"/>
+<rect x="208.17" y="52" width="79.15" height="8" fill="#3178c6"/>
+<rect x="287.31" y="52" width="33.66" height="8" fill="#b07219"/>
+<rect x="320.97" y="52" width="32.32" height="8" fill="#41b883"/>
+<rect x="353.29" y="52" width="6.92" height="8" fill="#f1e05a"/>
+<rect x="360.21" y="52" width="5.14" height="8" fill="#e34c26"/>
+<rect x="365.35" y="52" width="3.01" height="8" fill="#89e051"/>
+<rect x="368.36" y="52" width="2.03" height="8" fill="#663399"/>
+<rect x="370.39" y="52" width="5.61" height="8" fill="#8b949e"/>
+<rect x="207.17" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="286.31" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="319.97" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="352.29" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="359.21" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="364.35" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="367.36" y="52" width="2" height="8" fill="#0d1117"/>
+<rect x="369.39" y="52" width="2" height="8" fill="#0d1117"/>
 </g>
 <circle cx="29" cy="87.5" r="5" fill="#3572A5"/>
 <text class="n" x="40" y="92">Python</text>
