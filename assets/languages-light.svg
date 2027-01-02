@@ -5,22 +5,22 @@
 <text class="h" x="24" y="36">Languages</text>
 <clipPath id="bar"><rect x="24" y="52" width="352" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="52" width="184.22" height="8" fill="#3572A5"/>
-<rect x="208.22" y="52" width="79.46" height="8" fill="#3178c6"/>
-<rect x="287.67" y="52" width="33.42" height="8" fill="#b07219"/>
-<rect x="321.09" y="52" width="32.32" height="8" fill="#41b883"/>
-<rect x="353.41" y="52" width="6.90" height="8" fill="#f1e05a"/>
-<rect x="360.31" y="52" width="5.11" height="8" fill="#e34c26"/>
-<rect x="365.42" y="52" width="2.99" height="8" fill="#89e051"/>
-<rect x="368.41" y="52" width="2.02" height="8" fill="#663399"/>
+<rect x="24.00" y="52" width="184.12" height="8" fill="#3572A5"/>
+<rect x="208.12" y="52" width="79.50" height="8" fill="#3178c6"/>
+<rect x="287.62" y="52" width="33.44" height="8" fill="#b07219"/>
+<rect x="321.06" y="52" width="32.34" height="8" fill="#41b883"/>
+<rect x="353.40" y="52" width="6.90" height="8" fill="#f1e05a"/>
+<rect x="360.30" y="52" width="5.12" height="8" fill="#e34c26"/>
+<rect x="365.41" y="52" width="2.99" height="8" fill="#89e051"/>
+<rect x="368.40" y="52" width="2.02" height="8" fill="#663399"/>
 <rect x="370.43" y="52" width="5.57" height="8" fill="#8b949e"/>
-<rect x="207.22" y="52" width="2" height="8" fill="#ffffff"/>
-<rect x="286.67" y="52" width="2" height="8" fill="#ffffff"/>
-<rect x="320.09" y="52" width="2" height="8" fill="#ffffff"/>
-<rect x="352.41" y="52" width="2" height="8" fill="#ffffff"/>
-<rect x="359.31" y="52" width="2" height="8" fill="#ffffff"/>
-<rect x="364.42" y="52" width="2" height="8" fill="#ffffff"/>
-<rect x="367.41" y="52" width="2" height="8" fill="#ffffff"/>
+<rect x="207.12" y="52" width="2" height="8" fill="#ffffff"/>
+<rect x="286.62" y="52" width="2" height="8" fill="#ffffff"/>
+<rect x="320.06" y="52" width="2" height="8" fill="#ffffff"/>
+<rect x="352.40" y="52" width="2" height="8" fill="#ffffff"/>
+<rect x="359.30" y="52" width="2" height="8" fill="#ffffff"/>
+<rect x="364.41" y="52" width="2" height="8" fill="#ffffff"/>
+<rect x="367.40" y="52" width="2" height="8" fill="#ffffff"/>
 <rect x="369.43" y="52" width="2" height="8" fill="#ffffff"/>
 </g>
 <circle cx="29" cy="87.5" r="5" fill="#3572A5"/>
